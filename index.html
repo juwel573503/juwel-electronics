@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Juwel Electronics | Jamuna Exclusive Showroom</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+header{
+    background:#fff;
+    padding:15px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 12px rgba(0,0,0,.12);
+}
+
+.logo{
+    font-size:25px;
+    font-weight:800;
+}
+
+.logo span{
+    color:#e21b23;
+}
+
+.call{
+    background:#e21b23;
+    color:white;
+    padding:11px 18px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(135deg,#fff,#ffe7e7);
+    text-align:center;
+    padding:65px 6%;
+}
+
+.badge{
+    display:inline-block;
+    background:#e21b23;
+    color:#fff;
+    padding:10px 22px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:44px;
+    margin-bottom:15px;
+}
+
+.hero h1 span{
+    color:#e21b23;
+}
+
+.hero p{
+    font-size:19px;
+    max-width:700px;
+    margin:auto auto 25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#e21b23;
+    color:white;
+    padding:15px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:17px;
+}
+
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:55px 6%;
+}
+
+.title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:35px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.product{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.2s;
+}
+
+.product:hover{
+    transform:translateY(-5px);
+}
+
+.product-img{
+    height:130px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:65px;
+}
+
+.product h3{
+    font-size:21px;
+    margin:10px 0;
+}
+
+.product p{
+    color:#666;
+}
+
+.order-btn{
+    margin-top:15px;
+    border:0;
+    background:#e21b23;
+    color:#fff;
+    padding:11px 22px;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:#fff;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 4px 18px rgba(0,0,0,.07);
+}
+
+.feature-icon{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.order-area{
+    background:#111;
+    padding:60px 6%;
+}
+
+.order-area .title{
+    color:#fff;
+}
+
+.form-box{
+    max-width:650px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+}
+
+.form-group{
+    margin-bottom:16px;
+}
+
+.form-group label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:7px;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:13px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.submit{
+    width:100%;
+    padding:15px;
+    border:0;
+    border-radius:8px;
+    background:#25d366;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.contact{
+    text-align:center;
+    padding:50px 6%;
+    background:#ffe8e8;
+}
+
+.contact h2{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.contact p{
+    margin:7px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:18px;
+    bottom:18px;
+    z-index:2000;
+}
+
+.whatsapp a{
+    background:#25d366;
+    color:white;
+    text-decoration:none;
+    padding:15px 22px;
+    border-radius:35px;
+    font-weight:bold;
+    box-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+@media(max-width:600px){
+
+    .hero h1{
+        font-size:31px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .title{
+        font-size:27px;
+    }
+
+    .logo{
+        font-size:20px;
+    }
+
+    .call{
+        font-size:14px;
+        padding:9px 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<span>Juwel</span> Electronics
+</div>
+
+<a class="call" href="tel:+8801821573503">
+📞 কল করুন
+</a>
+
+</header>
+
+
+<section class="hero">
+
+<div class="badge">
+🔥 বিশেষ অফার চলছে
+</div>
+
+<h1>
+Jamuna পণ্য কিনুন<br>
+<span>Juwel Electronics</span> থেকে
+</h1>
+
+<p>
+Jamuna-এর বিভিন্ন ইলেকট্রনিক্স পণ্য
+অরিজিনাল পণ্য ও Warranty সুবিধাসহ।
+</p>
+
+<a href="#order" class="btn">
+🛒 এখনই অর্ডার করুন
+</a>
+
+</section>
+
+
+<section class="section">
+
+<h2 class="title">
+আমাদের Jamuna পণ্যসমূহ
+</h2>
+
+<div class="products">
+
+
+<div class="product">
+
+<div class="product-img">❄️</div>
+
+<h3>Refrigerator</h3>
+
+<p>Jamuna Refrigerator</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Refrigerator')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-img">📺</div>
+
+<h3>Smart TV</h3>
+
+<p>Jamuna Smart TV</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Smart TV')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-img">❄️</div>
+
+<h3>Air Conditioner</h3>
+
+<p>Jamuna AC</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Air Conditioner')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-img">🌀</div>
+
+<h3>Ceiling Fan</h3>
+
+<p>Jamuna Fan</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Ceiling Fan')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-img">🧺</div>
+
+<h3>Washing Machine</h3>
+
+<p>Jamuna Washing Machine</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Washing Machine')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-img">🍚</div>
+
+<h3>Rice Cooker</h3>
+
+<p>Jamuna Rice Cooker</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Rice Cooker')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-img">🥤</div>
+
+<h3>Blender</h3>
+
+<p>Jamuna Blender</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Blender')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-img">☕</div>
+
+<h3>Electric Kettle</h3>
+
+<p>Jamuna Electric Kettle</p>
+
+<button class="order-btn"
+onclick="chooseProduct('Electric Kettle')">
+অর্ডার করুন
+</button>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<h2 class="title">
+কেন Juwel Electronics?
+</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<div class="feature-icon">✅</div>
+
+<h3>অরিজিনাল পণ্য</h3>
+
+<p>Jamuna-এর অরিজিনাল পণ্য।</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">🛡️</div>
+
+<h3>Warranty</h3>
+
+<p>প্রযোজ্য পণ্যে Warranty সুবিধা।</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">🚚</div>
+
+<h3>দ্রুত Delivery</h3>
+
+<p>Hatiya এলাকায় দ্রুত Delivery।</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">🏪</div>
+
+<h3>বিশ্বস্ত শোরুম</h3>
+
+<p>সরাসরি শোরুম থেকে কেনাকাটা করুন।</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="order-area" id="order">
+
+<h2 class="title">
+অর্ডার করতে নিচের ফর্মটি পূরণ করুন
+</h2>
+
+<div class="form-box">
+
+<form onsubmit="sendOrder(event)">
+
+<div class="form-group">
+
+<label>আপনার নাম</label>
+
+<input
+type="text"
+id="name"
+placeholder="আপনার নাম"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>মোবাইল নম্বর</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="01XXXXXXXXX"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>পণ্য নির্বাচন করুন</label>
+
+<select id="product" required>
+
+<option value="">
+পণ্য নির্বাচন করুন
+</option>
+
+<option>Refrigerator</option>
+<option>Smart TV</option>
+<option>Air Conditioner</option>
+<option>Ceiling Fan</option>
+<option>Washing Machine</option>
+<option>Rice Cooker</option>
+<option>Blender</option>
+<option>Electric Kettle</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>আপনার ঠিকানা</label>
+
+<textarea
+id="address"
+rows="4"
+placeholder="সম্পূর্ণ ঠিকানা লিখুন"
+required></textarea>
+
+</div>
+
+
+<button class="submit" type="submit">
+
+📲 WhatsApp-এ অর্ডার পাঠান
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<section class="contact">
+
+<h2>
+Juwel Electronics
+</h2>
+
+<p>
+🏪 Jamuna Exclusive Showroom
+</p>
+
+<p>
+📍 Hatiya Super Market, Hatiya, Noakhali
+</p>
+
+<p>
+📞 01821573503
+</p>
+
+<br>
+
+<a
+class="btn"
+href="https://wa.me/8801821573503">
+💬 WhatsApp করুন
+</a>
+
+</section>
+
+
+<footer>
+
+<p>
+© 2026 Juwel Electronics
+</p>
+
+<p>
+Jamuna Exclusive Showroom
+</p>
+
+</footer>
+
+
+<div class="whatsapp">
+
+<a href="#order">
+🛒 অর্ডার করুন
+</a>
+
+</div>
+
+
+<script>
+
+const whatsappNumber = "8801821573503";
+
+
+function chooseProduct(productName){
+
+document.getElementById("product").value = productName;
+
+document.getElementById("order").scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+
+function sendOrder(event){
+
+event.preventDefault();
+
+
+const name =
+document.getElementById("name").value;
+
+const phone =
+document.getElementById("phone").value;
+
+const product =
+document.getElementById("product").value;
+
+const address =
+document.getElementById("address").value;
+
+
+const message =
+`🛒 নতুন অর্ডার
+
+👤 নাম: ${name}
+
+📞 মোবাইল: ${phone}
+
+📦 পণ্য: ${product}
+
+📍 ঠিকানা: ${address}
+
+🏪 Juwel Electronics
+Jamuna Exclusive Showroom
+Hatiya Super Market, Hatiya, Noakhali`;
+
+
+const url =
+"https://wa.me/" +
+whatsappNumber +
+"?text=" +
+encodeURIComponent(message);
+
+
+window.open(url,"_blank");
+
+}
+
+</script>
+
+</body>
+</html>
