@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="bn">
 <head>
@@ -14,8 +15,8 @@
 }
 
 body{
-    font-family:Arial, sans-serif;
-    background:#f5f5f5;
+    font-family:Arial,"Noto Sans Bengali",sans-serif;
+    background:#f5f6f8;
     color:#222;
 }
 
@@ -28,7 +29,7 @@ header{
     position:sticky;
     top:0;
     z-index:1000;
-    box-shadow:0 2px 12px rgba(0,0,0,.12);
+    box-shadow:0 2px 12px rgba(0,0,0,.10);
 }
 
 .logo{
@@ -40,17 +41,17 @@ header{
     color:#e21b23;
 }
 
-.call{
+.call-btn{
     background:#e21b23;
-    color:white;
-    padding:11px 18px;
-    border-radius:30px;
+    color:#fff;
     text-decoration:none;
+    padding:10px 18px;
+    border-radius:30px;
     font-weight:bold;
 }
 
 .hero{
-    background:linear-gradient(135deg,#fff,#ffe7e7);
+    background:linear-gradient(135deg,#fff,#ffe5e5);
     text-align:center;
     padding:65px 6%;
 }
@@ -62,7 +63,7 @@ header{
     padding:10px 22px;
     border-radius:30px;
     font-weight:bold;
-    margin-bottom:20px;
+    margin-bottom:18px;
 }
 
 .hero h1{
@@ -75,84 +76,199 @@ header{
 }
 
 .hero p{
-    font-size:19px;
-    max-width:700px;
+    max-width:750px;
     margin:auto auto 25px;
+    font-size:18px;
+    color:#555;
 }
 
-.btn{
+.main-btn{
     display:inline-block;
     background:#e21b23;
-    color:white;
-    padding:15px 30px;
-    border-radius:30px;
+    color:#fff;
     text-decoration:none;
+    padding:15px 32px;
+    border-radius:30px;
     font-weight:bold;
     font-size:17px;
 }
 
-.section{
-    max-width:1200px;
-    margin:auto;
-    padding:55px 6%;
+.categories{
+    padding:25px 6%;
+    background:#fff;
+    position:sticky;
+    top:65px;
+    z-index:900;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
 }
 
-.title{
+.category-list{
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    padding-bottom:3px;
+}
+
+.category-btn{
+    white-space:nowrap;
+    border:1px solid #ddd;
+    background:#fff;
+    padding:10px 17px;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.category-btn.active,
+.category-btn:hover{
+    background:#e21b23;
+    color:#fff;
+    border-color:#e21b23;
+}
+
+.section{
+    max-width:1250px;
+    margin:auto;
+    padding:50px 6%;
+}
+
+.section-title{
     text-align:center;
     font-size:32px;
-    margin-bottom:35px;
+    margin-bottom:30px;
+}
+
+.search-box{
+    max-width:650px;
+    margin:0 auto 30px;
+}
+
+.search-box input{
+    width:100%;
+    padding:15px 18px;
+    border:1px solid #ddd;
+    border-radius:30px;
+    font-size:16px;
+    outline:none;
 }
 
 .products{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    grid-template-columns:repeat(auto-fit,minmax(235px,1fr));
     gap:20px;
 }
 
 .product{
-    background:white;
-    padding:25px;
+    background:#fff;
     border-radius:18px;
-    text-align:center;
+    overflow:hidden;
     box-shadow:0 5px 20px rgba(0,0,0,.08);
     transition:.2s;
+    display:flex;
+    flex-direction:column;
 }
 
 .product:hover{
     transform:translateY(-5px);
 }
 
-.product-img{
-    height:130px;
+.product-image{
+    height:190px;
+    background:linear-gradient(135deg,#fff,#f1f1f1);
     display:flex;
     align-items:center;
     justify-content:center;
-    font-size:65px;
+    font-size:75px;
+    position:relative;
+}
+
+.offer-tag{
+    position:absolute;
+    top:12px;
+    left:12px;
+    background:#e21b23;
+    color:#fff;
+    padding:6px 10px;
+    border-radius:8px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.product-info{
+    padding:20px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+.category-name{
+    color:#e21b23;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:7px;
 }
 
 .product h3{
-    font-size:21px;
-    margin:10px 0;
+    font-size:18px;
+    margin-bottom:12px;
+    line-height:1.4;
 }
 
-.product p{
-    color:#666;
+.old-price{
+    color:#888;
+    text-decoration:line-through;
+    font-size:14px;
+}
+
+.offer-price{
+    color:#e21b23;
+    font-size:25px;
+    font-weight:800;
+    margin:3px 0 8px;
+}
+
+.stock{
+    font-size:13px;
+    margin-bottom:12px;
+}
+
+.in-stock{
+    color:#159447;
+}
+
+.out-stock{
+    color:#d00;
 }
 
 .order-btn{
-    margin-top:15px;
+    width:100%;
     border:0;
-    background:#e21b23;
+    background:#25d366;
     color:#fff;
-    padding:11px 22px;
-    border-radius:25px;
-    cursor:pointer;
+    padding:12px;
+    border-radius:9px;
+    font-size:16px;
     font-weight:bold;
+    cursor:pointer;
+    margin-top:auto;
+}
+
+.order-btn:hover{
+    background:#1da851;
+}
+
+.source-btn{
+    display:block;
+    text-align:center;
+    margin-top:8px;
+    color:#555;
+    font-size:12px;
+    text-decoration:none;
 }
 
 .features{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
     gap:20px;
 }
 
@@ -161,7 +277,7 @@ header{
     padding:25px;
     text-align:center;
     border-radius:15px;
-    box-shadow:0 4px 18px rgba(0,0,0,.07);
+    box-shadow:0 5px 18px rgba(0,0,0,.07);
 }
 
 .feature-icon{
@@ -169,12 +285,12 @@ header{
     margin-bottom:10px;
 }
 
-.order-area{
+.order-section{
     background:#111;
     padding:60px 6%;
 }
 
-.order-area .title{
+.order-section .section-title{
     color:#fff;
 }
 
@@ -196,7 +312,9 @@ header{
     margin-bottom:7px;
 }
 
-input,select,textarea{
+.form-group input,
+.form-group select,
+.form-group textarea{
     width:100%;
     padding:13px;
     border:1px solid #ddd;
@@ -204,13 +322,13 @@ input,select,textarea{
     font-size:16px;
 }
 
-.submit{
+.submit-btn{
     width:100%;
     padding:15px;
+    background:#25d366;
+    color:#fff;
     border:0;
     border-radius:8px;
-    background:#25d366;
-    color:white;
     font-size:18px;
     font-weight:bold;
     cursor:pointer;
@@ -219,12 +337,12 @@ input,select,textarea{
 .contact{
     text-align:center;
     padding:50px 6%;
-    background:#ffe8e8;
+    background:#ffe7e7;
 }
 
 .contact h2{
     font-size:30px;
-    margin-bottom:15px;
+    margin-bottom:12px;
 }
 
 .contact p{
@@ -233,49 +351,100 @@ input,select,textarea{
 
 footer{
     background:#111;
-    color:white;
+    color:#fff;
     text-align:center;
     padding:25px;
 }
 
-.whatsapp{
+.floating{
     position:fixed;
     right:18px;
     bottom:18px;
     z-index:2000;
 }
 
-.whatsapp a{
+.floating a{
+    display:block;
     background:#25d366;
-    color:white;
+    color:#fff;
     text-decoration:none;
-    padding:15px 22px;
+    padding:15px 20px;
     border-radius:35px;
     font-weight:bold;
     box-shadow:0 5px 20px rgba(0,0,0,.25);
 }
 
+.empty{
+    text-align:center;
+    padding:40px;
+    color:#777;
+    display:none;
+}
+
 @media(max-width:600px){
 
-    .hero h1{
-        font-size:31px;
-    }
-
-    .hero p{
-        font-size:16px;
-    }
-
-    .title{
-        font-size:27px;
+    header{
+        padding:12px 4%;
     }
 
     .logo{
         font-size:20px;
     }
 
-    .call{
+    .call-btn{
+        padding:8px 12px;
+        font-size:13px;
+    }
+
+    .hero{
+        padding:50px 5%;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .categories{
+        top:58px;
+        padding:15px 4%;
+    }
+
+    .section{
+        padding:40px 4%;
+    }
+
+    .section-title{
+        font-size:27px;
+    }
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+        gap:12px;
+    }
+
+    .product-image{
+        height:145px;
+        font-size:55px;
+    }
+
+    .product-info{
+        padding:13px;
+    }
+
+    .product h3{
+        font-size:15px;
+    }
+
+    .offer-price{
+        font-size:20px;
+    }
+
+    .order-btn{
         font-size:14px;
-        padding:9px 13px;
     }
 }
 </style>
@@ -285,410 +454,1143 @@ footer{
 
 <header>
 
-<div class="logo">
-<span>Juwel</span> Electronics
-</div>
+    <div class="logo">
+        <span>Juwel</span> Electronics
+    </div>
 
-<a class="call" href="tel:+8801821573503">
-📞 কল করুন
-</a>
+    <a class="call-btn" href="tel:+8801821573503">
+        📞 কল করুন
+    </a>
 
 </header>
 
 
 <section class="hero">
 
-<div class="badge">
-🔥 বিশেষ অফার চলছে
-</div>
+    <div class="badge">
+        🔥 বিশেষ অফার
+    </div>
 
-<h1>
-Jamuna পণ্য কিনুন<br>
-<span>Juwel Electronics</span> থেকে
-</h1>
+    <h1>
+        Jamuna পণ্য কিনুন<br>
+        <span>Juwel Electronics</span> থেকে
+    </h1>
 
-<p>
-Jamuna-এর বিভিন্ন ইলেকট্রনিক্স পণ্য
-অরিজিনাল পণ্য ও Warranty সুবিধাসহ।
-</p>
+    <p>
+        Jamuna-এর বিভিন্ন ইলেকট্রনিক্স ও হোম অ্যাপ্লায়েন্স
+        পণ্য বিশেষ অফারে।
+    </p>
 
-<a href="#order" class="btn">
-🛒 এখনই অর্ডার করুন
-</a>
+    <a href="#products" class="main-btn">
+        🛒 পণ্য দেখুন
+    </a>
+
+</section>
+
+
+<section class="categories">
+
+    <div class="category-list">
+
+        <button class="category-btn active"
+        onclick="filterCategory('all',this)">
+            সব পণ্য
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('gas-stove',this)">
+            🔥 Gas Stove
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('rice-cooker',this)">
+            🍚 Rice Cooker
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('fan',this)">
+            🌀 Fan
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('frypan',this)">
+            🍳 Frypan
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('refrigerator',this)">
+            🧊 Refrigerator
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('ac',this)">
+            ❄️ AC
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('tv',this)">
+            📺 Television
+        </button>
+
+        <button class="category-btn"
+        onclick="filterCategory('mixer',this)">
+            🥤 Mixer Grinder
+        </button>
+
+    </div>
+
+</section>
+
+
+<section class="section" id="products">
+
+    <h2 class="section-title">
+        আমাদের Jamuna পণ্য
+    </h2>
+
+    <div class="search-box">
+
+        <input
+        type="text"
+        id="search"
+        placeholder="🔎 পণ্যের নাম বা মডেল খুঁজুন..."
+        oninput="renderProducts()">
+
+    </div>
+
+    <div class="products" id="productGrid"></div>
+
+    <div class="empty" id="empty">
+        কোনো পণ্য পাওয়া যায়নি।
+    </div>
 
 </section>
 
 
 <section class="section">
 
-<h2 class="title">
-আমাদের Jamuna পণ্যসমূহ
-</h2>
+    <h2 class="section-title">
+        কেন Juwel Electronics?
+    </h2>
 
-<div class="products">
+    <div class="features">
 
+        <div class="feature">
+            <div class="feature-icon">✅</div>
+            <h3>অরিজিনাল Jamuna</h3>
+            <p>Jamuna ব্র্যান্ডের পণ্য।</p>
+        </div>
 
-<div class="product">
+        <div class="feature">
+            <div class="feature-icon">🔥</div>
+            <h3>বিশেষ অফার</h3>
+            <p>Jamuna eStore-এর বর্তমান দামের ওপর আরও ৫% কম অফার।</p>
+        </div>
 
-<div class="product-img">❄️</div>
+        <div class="feature">
+            <div class="feature-icon">🚚</div>
+            <h3>Delivery</h3>
+            <p>Hatiya এলাকায় দ্রুত Delivery সুবিধা।</p>
+        </div>
 
-<h3>Refrigerator</h3>
+        <div class="feature">
+            <div class="feature-icon">📱</div>
+            <h3>সহজ অর্ডার</h3>
+            <p>WhatsApp-এর মাধ্যমে সহজেই অর্ডার করুন।</p>
+        </div>
 
-<p>Jamuna Refrigerator</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Refrigerator')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-<div class="product">
-
-<div class="product-img">📺</div>
-
-<h3>Smart TV</h3>
-
-<p>Jamuna Smart TV</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Smart TV')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-<div class="product">
-
-<div class="product-img">❄️</div>
-
-<h3>Air Conditioner</h3>
-
-<p>Jamuna AC</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Air Conditioner')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-<div class="product">
-
-<div class="product-img">🌀</div>
-
-<h3>Ceiling Fan</h3>
-
-<p>Jamuna Fan</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Ceiling Fan')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-<div class="product">
-
-<div class="product-img">🧺</div>
-
-<h3>Washing Machine</h3>
-
-<p>Jamuna Washing Machine</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Washing Machine')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-<div class="product">
-
-<div class="product-img">🍚</div>
-
-<h3>Rice Cooker</h3>
-
-<p>Jamuna Rice Cooker</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Rice Cooker')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-<div class="product">
-
-<div class="product-img">🥤</div>
-
-<h3>Blender</h3>
-
-<p>Jamuna Blender</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Blender')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-<div class="product">
-
-<div class="product-img">☕</div>
-
-<h3>Electric Kettle</h3>
-
-<p>Jamuna Electric Kettle</p>
-
-<button class="order-btn"
-onclick="chooseProduct('Electric Kettle')">
-অর্ডার করুন
-</button>
-
-</div>
-
-
-</div>
+    </div>
 
 </section>
 
 
-<section class="section">
+<section class="order-section" id="order">
 
-<h2 class="title">
-কেন Juwel Electronics?
-</h2>
+    <h2 class="section-title">
+        এখনই অর্ডার করুন
+    </h2>
 
-<div class="features">
+    <div class="form-box">
 
-<div class="feature">
+        <form onsubmit="sendOrder(event)">
 
-<div class="feature-icon">✅</div>
+            <div class="form-group">
 
-<h3>অরিজিনাল পণ্য</h3>
+                <label>আপনার নাম</label>
 
-<p>Jamuna-এর অরিজিনাল পণ্য।</p>
+                <input
+                id="customerName"
+                type="text"
+                placeholder="আপনার নাম"
+                required>
 
-</div>
-
-
-<div class="feature">
-
-<div class="feature-icon">🛡️</div>
-
-<h3>Warranty</h3>
-
-<p>প্রযোজ্য পণ্যে Warranty সুবিধা।</p>
-
-</div>
+            </div>
 
 
-<div class="feature">
+            <div class="form-group">
 
-<div class="feature-icon">🚚</div>
+                <label>মোবাইল নম্বর</label>
 
-<h3>দ্রুত Delivery</h3>
+                <input
+                id="customerPhone"
+                type="tel"
+                placeholder="01XXXXXXXXX"
+                required>
 
-<p>Hatiya এলাকায় দ্রুত Delivery।</p>
-
-</div>
-
-
-<div class="feature">
-
-<div class="feature-icon">🏪</div>
-
-<h3>বিশ্বস্ত শোরুম</h3>
-
-<p>সরাসরি শোরুম থেকে কেনাকাটা করুন।</p>
-
-</div>
-
-</div>
-
-</section>
+            </div>
 
 
-<section class="order-area" id="order">
+            <div class="form-group">
 
-<h2 class="title">
-অর্ডার করতে নিচের ফর্মটি পূরণ করুন
-</h2>
+                <label>পণ্য নির্বাচন করুন</label>
 
-<div class="form-box">
+                <select id="selectedProduct" required>
 
-<form onsubmit="sendOrder(event)">
+                    <option value="">
+                        পণ্য নির্বাচন করুন
+                    </option>
 
-<div class="form-group">
+                </select>
 
-<label>আপনার নাম</label>
-
-<input
-type="text"
-id="name"
-placeholder="আপনার নাম"
-required>
-
-</div>
+            </div>
 
 
-<div class="form-group">
+            <div class="form-group">
 
-<label>মোবাইল নম্বর</label>
+                <label>আপনার ঠিকানা</label>
 
-<input
-type="tel"
-id="phone"
-placeholder="01XXXXXXXXX"
-required>
+                <textarea
+                id="customerAddress"
+                rows="4"
+                placeholder="সম্পূর্ণ ঠিকানা"
+                required></textarea>
 
-</div>
-
-
-<div class="form-group">
-
-<label>পণ্য নির্বাচন করুন</label>
-
-<select id="product" required>
-
-<option value="">
-পণ্য নির্বাচন করুন
-</option>
-
-<option>Refrigerator</option>
-<option>Smart TV</option>
-<option>Air Conditioner</option>
-<option>Ceiling Fan</option>
-<option>Washing Machine</option>
-<option>Rice Cooker</option>
-<option>Blender</option>
-<option>Electric Kettle</option>
-
-</select>
-
-</div>
+            </div>
 
 
-<div class="form-group">
+            <button class="submit-btn" type="submit">
+                📲 WhatsApp-এ অর্ডার পাঠান
+            </button>
 
-<label>আপনার ঠিকানা</label>
+        </form>
 
-<textarea
-id="address"
-rows="4"
-placeholder="সম্পূর্ণ ঠিকানা লিখুন"
-required></textarea>
-
-</div>
-
-
-<button class="submit" type="submit">
-
-📲 WhatsApp-এ অর্ডার পাঠান
-
-</button>
-
-</form>
-
-</div>
+    </div>
 
 </section>
 
 
 <section class="contact">
 
-<h2>
-Juwel Electronics
-</h2>
+    <h2>Juwel Electronics</h2>
 
-<p>
-🏪 Jamuna Exclusive Showroom
-</p>
+    <p>🏪 Jamuna Exclusive Showroom</p>
 
-<p>
-📍 Hatiya Super Market, Hatiya, Noakhali
-</p>
+    <p>📍 Hatiya Super Market, Hatiya, Noakhali</p>
 
-<p>
-📞 01821573503
-</p>
+    <p>📞 01821573503</p>
 
-<br>
+    <br>
 
-<a
-class="btn"
-href="https://wa.me/8801821573503">
-💬 WhatsApp করুন
-</a>
+    <a
+    class="main-btn"
+    href="https://wa.me/8801821573503">
+        💬 WhatsApp করুন
+    </a>
 
 </section>
 
 
 <footer>
 
-<p>
-© 2026 Juwel Electronics
-</p>
+    <p>
+        © 2026 Juwel Electronics
+    </p>
 
-<p>
-Jamuna Exclusive Showroom
-</p>
+    <p>
+        Jamuna Exclusive Showroom
+    </p>
 
 </footer>
 
 
-<div class="whatsapp">
+<div class="floating">
 
-<a href="#order">
-🛒 অর্ডার করুন
-</a>
+    <a href="#order">
+        🛒 অর্ডার করুন
+    </a>
 
 </div>
 
 
 <script>
 
-const whatsappNumber = "8801821573503";
+/*
+=========================================
+Juwel Electronics Product List
+Jamuna eStore price থেকে 5% কম
+=========================================
+*/
+
+const WHATSAPP = "8801821573503";
+
+let currentCategory = "all";
 
 
-function chooseProduct(productName){
+const products = [
 
-document.getElementById("product").value = productName;
+/* GAS STOVE */
 
-document.getElementById("order").scrollIntoView({
-behavior:"smooth"
-});
+{
+name:"Jamuna Gas Stove JGS-CC22G Knight LPG/NG",
+category:"gas-stove",
+price:4680,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-GB22G Leaf LPG/NG",
+category:"gas-stove",
+price:5250,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-CC01G Knight LPG/NG",
+category:"gas-stove",
+price:2500,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-NB01G Dreamy",
+category:"gas-stove",
+price:2680,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-NB12G Dreamy",
+category:"gas-stove",
+price:4980,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-SB12G Magical",
+category:"gas-stove",
+price:4980,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-GB12G Floral",
+category:"gas-stove",
+price:4980,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-GB02G Galaxy",
+category:"gas-stove",
+price:4880,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-NB02G Skyline",
+category:"gas-stove",
+price:4880,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-SB01G Skyline",
+category:"gas-stove",
+price:2680,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-SB02G Joba",
+category:"gas-stove",
+price:4880,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-D2 Red Flower",
+category:"gas-stove",
+price:4380,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-S1 Red Flower",
+category:"gas-stove",
+price:2380,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-D2 Blue Flower",
+category:"gas-stove",
+price:4380,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-S1 Blue Flower",
+category:"gas-stove",
+price:2380,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-SSD2",
+category:"gas-stove",
+price:3180,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+{
+name:"Jamuna Gas Stove JGS-201SSWD",
+category:"gas-stove",
+price:2780,
+icon:"🔥",
+url:"https://www.estorejamuna.com/category/jamuna-gas-stove",
+stock:true
+},
+
+
+/* RICE COOKER */
+
+{
+name:"Jamuna Rice Cooker JRCD-300SAB",
+category:"rice-cooker",
+price:3570,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:false
+},
+
+{
+name:"Jamuna Rice Cooker JRCD-300SAP",
+category:"rice-cooker",
+price:3570,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:false
+},
+
+{
+name:"Jamuna Rice Cooker JRCD-300AAR",
+category:"rice-cooker",
+price:3570,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:false
+},
+
+{
+name:"Jamuna Rice Cooker JRCD-300SAR",
+category:"rice-cooker",
+price:3570,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+{
+name:"Jamuna Rice Cooker JRC-300SAG",
+category:"rice-cooker",
+price:3570,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+{
+name:"Jamuna Rice Cooker JRC-300SAB",
+category:"rice-cooker",
+price:3570,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+{
+name:"Jamuna Rice Cooker JRC-180SAB",
+category:"rice-cooker",
+price:2940,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+{
+name:"Jamuna Rice Cooker JRC-220SAG",
+category:"rice-cooker",
+price:3270,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+{
+name:"Jamuna Rice Cooker JRC-220SAR",
+category:"rice-cooker",
+price:3270,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+{
+name:"Jamuna Rice Cooker JRC-220SAB",
+category:"rice-cooker",
+price:3270,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+{
+name:"Jamuna Rice Cooker JRC-180SAR",
+category:"rice-cooker",
+price:2940,
+icon:"🍚",
+url:"https://www.estorejamuna.com/category/rice-cooker",
+stock:true
+},
+
+
+/* FAN */
+
+{
+name:"Jamuna Fan Super Deluxe Aluminium Off White 48 inch",
+category:"fan",
+price:3600,
+icon:"🌀",
+url:"https://www.estorejamuna.com/category/fan-super-deluxe",
+stock:true
+},
+
+{
+name:"Jamuna Fan Super Deluxe PLUS Off White 36 inch",
+category:"fan",
+price:3200,
+icon:"🌀",
+url:"https://www.estorejamuna.com/category/fan-super-deluxe",
+stock:true
+},
+
+{
+name:"Jamuna Fan Super Deluxe Off White 56 inch Aluminium",
+category:"fan",
+price:4000,
+icon:"🌀",
+url:"https://www.estorejamuna.com/category/fan-super-deluxe",
+stock:true
+},
+
+{
+name:"Jamuna Fan Super Deluxe Aluminium White 56 inch",
+category:"fan",
+price:4000,
+icon:"🌀",
+url:"https://www.estorejamuna.com/category/fan-super-deluxe",
+stock:false
+},
+
+
+/* FRYPAN */
+
+{
+name:"Frypan JNF-28GL Ceramic Orange",
+category:"frypan",
+price:1620,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"Frypan JNF-26GL Ceramic Orange",
+category:"frypan",
+price:1390,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"Frypan JNF-24GL Ceramic Orange",
+category:"frypan",
+price:1310,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"Frypan JNF-22GL Ceramic Orange",
+category:"frypan",
+price:1080,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"Frypan JNF-28 Ceramic Orange",
+category:"frypan",
+price:1305,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"Frypan JNF-26 Ceramic Orange",
+category:"frypan",
+price:1165,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"Frypan JNF-24 Ceramic Orange",
+category:"frypan",
+price:1090,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"Frypan JNF-22 Ceramic Orange",
+category:"frypan",
+price:940,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"JNF-28 Black Frypan",
+category:"frypan",
+price:1215,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+{
+name:"JNF-26 Black Frypan",
+category:"frypan",
+price:1085,
+icon:"🍳",
+url:"https://www.estorejamuna.com/category/frypan",
+stock:true
+},
+
+
+/* REFRIGERATOR */
+
+{
+name:"Jamuna 348L Refrigerator JE6-BM3D8QD Flora Mist",
+category:"refrigerator",
+price:48139.20,
+icon:"🧊",
+url:"https://www.estorejamuna.com/category/refrigerator",
+stock:true
+},
+
+{
+name:"Jamuna 264L Refrigerator JE6-TM2F4QD Flora Mist",
+category:"refrigerator",
+price:39859.20,
+icon:"🧊",
+url:"https://www.estorejamuna.com/category/refrigerator",
+stock:true
+},
+
+{
+name:"Jamuna 228L Refrigerator JE5-TM2B8QD Fusion Floral",
+category:"refrigerator",
+price:37069.20,
+icon:"🧊",
+url:"https://www.estorejamuna.com/category/refrigerator",
+stock:true
+},
+
+
+/* AIR CONDITIONER */
+
+{
+name:"Jamuna AC JEC-24IN Supreme Champagne",
+category:"ac",
+price:76398,
+icon:"❄️",
+url:"https://www.estorejamuna.com/category/air-conditioner",
+stock:true
+},
+
+{
+name:"Jamuna AC JEC-18IN Supreme Champagne",
+category:"ac",
+price:61948,
+icon:"❄️",
+url:"https://www.estorejamuna.com/category/air-conditioner",
+stock:true
+},
+
+{
+name:"Jamuna AC JEC-24IN Deluxe Gray",
+category:"ac",
+price:73848,
+icon:"❄️",
+url:"https://www.estorejamuna.com/category/air-conditioner",
+stock:true
+},
+
+
+/* TELEVISION */
+
+{
+name:"Jamuna 32 inch Smart Google TV J32BEFS-Q12 Popular",
+category:"tv",
+price:26500,
+icon:"📺",
+url:"https://www.estorejamuna.com/category/television",
+stock:false
+},
+
+{
+name:"Jamuna 32 inch Smart Google TV J32BEFS-Q12 Prime",
+category:"tv",
+price:29500,
+icon:"📺",
+url:"https://www.estorejamuna.com/category/television",
+stock:false
+},
+
+{
+name:"Jamuna 55 inch Smart Google TV J55BEFS-Q7 Neo",
+category:"tv",
+price:65600,
+icon:"📺",
+url:"https://www.estorejamuna.com/category/television",
+stock:true
+},
+
+{
+name:'Jamuna 43" Smart Google TV J43BEFS-Q7 Luma',
+category:"tv",
+price:42000,
+icon:"📺",
+url:"https://www.estorejamuna.com/product/927",
+stock:true
+},
+
+
+/* MIXER GRINDER */
+
+{
+name:"Jamuna Mixer Grinder JMG-1000UC Red Thor",
+category:"mixer",
+price:5227.50,
+icon:"🥤",
+url:"https://www.estorejamuna.com/product/685",
+stock:false
+},
+
+{
+name:"Jamuna Mixer Grinder JMG-1000UC Light Blue Thor",
+category:"mixer",
+price:5227.50,
+icon:"🥤",
+url:"https://www.estorejamuna.com/product/686",
+stock:false
+},
+
+{
+name:"Jamuna Mixer Grinder JMG-1000KC Red Tornado",
+category:"mixer",
+price:6000,
+icon:"🥤",
+url:"https://www.estorejamuna.com/product/679",
+stock:false
+},
+
+{
+name:"Jamuna Mixer Grinder JMG-850KC Red Bullet",
+category:"mixer",
+price:5350,
+icon:"🥤",
+url:"https://www.estorejamuna.com/product/681",
+stock:false
+},
+
+{
+name:"Jamuna Mixer Grinder JMG-850KC Black Bullet",
+category:"mixer",
+price:4547.50,
+icon:"🥤",
+url:"https://www.estorejamuna.com/product/680",
+stock:true
+},
+
+{
+name:"Jamuna Mixer Grinder JMG-765KC Red Speedy",
+category:"mixer",
+price:0,
+icon:"🥤",
+url:"https://www.estorejamuna.com/product/683",
+stock:true
+}
+
+];
+
+
+function formatMoney(number){
+
+    if(!number){
+        return "দাম জানতে যোগাযোগ করুন";
+    }
+
+    return "৳" + Math.round(number).toLocaleString("en-BD");
+
+}
+
+
+function getOfferPrice(price){
+
+    if(!price){
+        return 0;
+    }
+
+    return price * 0.95;
+
+}
+
+
+function categoryName(category){
+
+    const names = {
+
+        "gas-stove":"Gas Stove",
+        "rice-cooker":"Rice Cooker",
+        "fan":"Fan",
+        "frypan":"Frypan",
+        "refrigerator":"Refrigerator",
+        "ac":"Air Conditioner",
+        "tv":"Television",
+        "mixer":"Mixer Grinder"
+
+    };
+
+    return names[category] || category;
+
+}
+
+
+function renderProducts(){
+
+    const grid =
+    document.getElementById("productGrid");
+
+    const empty =
+    document.getElementById("empty");
+
+    const search =
+    document.getElementById("search")
+    .value
+    .toLowerCase()
+    .trim();
+
+
+    const filtered =
+    products.filter(product => {
+
+        const matchCategory =
+        currentCategory === "all" ||
+        product.category === currentCategory;
+
+        const matchSearch =
+        product.name.toLowerCase()
+        .includes(search);
+
+        return matchCategory && matchSearch;
+
+    });
+
+
+    grid.innerHTML = "";
+
+
+    if(filtered.length === 0){
+
+        empty.style.display = "block";
+        return;
+
+    }
+
+
+    empty.style.display = "none";
+
+
+    filtered.forEach((product,index) => {
+
+        const offer =
+        getOfferPrice(product.price);
+
+
+        const stockText =
+        product.stock
+        ? "● In Stock"
+        : "● Stock Check করুন";
+
+
+        const stockClass =
+        product.stock
+        ? "in-stock"
+        : "out-stock";
+
+
+        const card =
+        document.createElement("div");
+
+        card.className = "product";
+
+
+        card.innerHTML = `
+
+            <div class="product-image">
+
+                <div class="offer-tag">
+                    ৫% কম
+                </div>
+
+                ${product.icon}
+
+            </div>
+
+
+            <div class="product-info">
+
+                <div class="category-name">
+                    ${categoryName(product.category)}
+                </div>
+
+                <h3>
+                    ${product.name}
+                </h3>
+
+                ${
+                    product.price
+                    ? `
+                    <div class="old-price">
+                        eStore: ${formatMoney(product.price)}
+                    </div>
+
+                    <div class="offer-price">
+                        ${formatMoney(offer)}
+                    </div>
+                    `
+                    :
+                    `
+                    <div class="offer-price">
+                        দাম জানতে যোগাযোগ করুন
+                    </div>
+                    `
+                }
+
+                <div class="stock ${stockClass}">
+                    ${stockText}
+                </div>
+
+
+                <button
+                class="order-btn"
+                onclick="orderProduct(${index}, '${escapeQuotes(product.name)}')">
+
+                    🛒 WhatsApp অর্ডার
+
+                </button>
+
+
+                <a
+                class="source-btn"
+                href="${product.url}"
+                target="_blank">
+
+                    Jamuna-এর পণ্য দেখুন
+
+                </a>
+
+            </div>
+        `;
+
+
+        grid.appendChild(card);
+
+    });
+
+}
+
+
+function escapeQuotes(text){
+
+    return text
+    .replace(/'/g,"\\'")
+    .replace(/"/g,'&quot;');
+
+}
+
+
+function orderProduct(index,name){
+
+    const product =
+    products.find(p => p.name === name);
+
+    if(!product){
+        return;
+    }
+
+
+    document.getElementById("selectedProduct").value =
+    product.name;
+
+
+    document.getElementById("order")
+    .scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+
+function filterCategory(category,button){
+
+    currentCategory = category;
+
+
+    document
+    .querySelectorAll(".category-btn")
+    .forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+
+    button.classList.add("active");
+
+
+    renderProducts();
+
+
+    document
+    .getElementById("products")
+    .scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+
+function loadOrderProducts(){
+
+    const select =
+    document.getElementById("selectedProduct");
+
+
+    products.forEach(product => {
+
+        const option =
+        document.createElement("option");
+
+        option.value =
+        product.name;
+
+        option.textContent =
+        product.name;
+
+        select.appendChild(option);
+
+    });
 
 }
 
 
 function sendOrder(event){
 
-event.preventDefault();
+    event.preventDefault();
 
 
-const name =
-document.getElementById("name").value;
+    const name =
+    document.getElementById("customerName").value;
 
-const phone =
-document.getElementById("phone").value;
+    const phone =
+    document.getElementById("customerPhone").value;
 
-const product =
-document.getElementById("product").value;
+    const product =
+    document.getElementById("selectedProduct").value;
 
-const address =
-document.getElementById("address").value;
+    const address =
+    document.getElementById("customerAddress").value;
 
 
-const message =
+    const selected =
+    products.find(p => p.name === product);
+
+
+    let offerPrice = "";
+
+    if(selected && selected.price){
+
+        offerPrice =
+        formatMoney(
+            getOfferPrice(selected.price)
+        );
+
+    }
+
+
+    const message =
+
 `🛒 নতুন অর্ডার
 
 👤 নাম: ${name}
@@ -697,6 +1599,8 @@ const message =
 
 📦 পণ্য: ${product}
 
+💰 Juwel Electronics Offer: ${offerPrice}
+
 📍 ঠিকানা: ${address}
 
 🏪 Juwel Electronics
@@ -704,18 +1608,29 @@ Jamuna Exclusive Showroom
 Hatiya Super Market, Hatiya, Noakhali`;
 
 
-const url =
-"https://wa.me/" +
-whatsappNumber +
-"?text=" +
-encodeURIComponent(message);
+    const whatsappURL =
+    "https://wa.me/" +
+    WHATSAPP +
+    "?text=" +
+    encodeURIComponent(message);
 
 
-window.open(url,"_blank");
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
 
 }
+
+
+/* Start Page */
+
+loadOrderProducts();
+
+renderProducts();
 
 </script>
 
 </body>
 </html>
+```
